@@ -1,0 +1,17 @@
+timestamp,sender,recipient,direction,external,url_present,attachment_present
+2026-11-20T09:00:00Z,alice@example.test,bob@example.test,outbound,false,false,false
+2026-11-20T09:12:00Z,alice@example.test,carol@example.test,outbound,false,false,false
+2026-11-20T10:00:00Z,bob@example.test,alice@example.test,outbound,false,false,false
+2026-11-20T10:20:00Z,carol@example.test,alice@example.test,outbound,false,false,false
+2026-11-21T08:10:00Z,alice@example.test,bob@example.test,outbound,false,false,false
+2026-11-21T08:15:00Z,alice@example.test,carol@example.test,outbound,false,false,false
+2026-11-21T08:16:00Z,alice@example.test,dave@example.test,outbound,false,true,false
+2026-11-21T08:17:00Z,alice@example.test,erin@example.test,outbound,true,true,true
+2026-11-21T08:18:00Z,alice@example.test,frank@example.test,outbound,true,false,true
+2026-11-21T08:19:00Z,alice@example.test,grace@example.test,outbound,true,true,false
+2026-11-21T08:20:00Z,alice@example.test,heidi@example.test,outbound,true,false,false
+2026-11-21T08:21:00Z,alice@example.test,ivan@example.test,outbound,true,true,false
+2026-11-21T08:22:00Z,alice@example.test,judy@example.test,outbound,true,false,true
+2026-11-21T08:23:00Z,alice@example.test,karl@example.test,outbound,true,true,false
+2026-11-21T08:24:00Z,alice@example.test,laura@example.test,outbound,true,false,false
+2026-11-21T08:25:00Z,alice@example.test,mallory@example.test,outbound,true,true,false

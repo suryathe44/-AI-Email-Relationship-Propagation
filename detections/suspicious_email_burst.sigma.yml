@@ -1,0 +1,31 @@
+title: Unusual Outbound Email Recipient Fan-Out
+id: 6d8c1e7b-9b3e-4e5d-8a8c-202611260001
+status: experimental
+description: >
+  Illustrative aggregation rule to identify a sender with an unusual number
+  of distinct recipients in a short period. Validate field mappings and
+  thresholds against the organization's normal email activity.
+author: Surya Singh Chauhan
+date: 2026/11/26
+logsource:
+  category: email
+  product: email_gateway
+detection:
+  selection:
+    direction: outbound
+  condition: selection
+fields:
+  - sender
+  - recipient
+  - timestamp
+falsepositives:
+  - Newsletters and mailing lists
+  - HR or IT announcements
+  - Legitimate bulk business communications
+level: medium
+---
+# Backend note:
+# This rule expresses the event filter only. Apply a backend-specific
+# aggregation on sender over a short time window, such as:
+# distinct_count(recipient) >= 10 within 10 minutes.
+# Sigma correlation/aggregation support varies by backend and version.
