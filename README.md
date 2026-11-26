@@ -84,5 +84,4 @@ Use only synthetic data or logs you are authorized to analyze. Do not test by se
 - NIST SP 800-177 Rev. 1, Trustworthy Email: https://doi.org/10.6028/NIST.SP.800-177r1
 - CISA, Phishing guidance infographic: https://www.cisa.gov/sites/default/files/2023-02/phishing-infographic-508c.pdf
 
----
-**Prepared as a safe academic research starter. Add your own reading notes, verified observations, and internship-specific details before final submission.**
+
